@@ -1,0 +1,11 @@
+{
+ "updated": "2026-12-12T14:15:00.199116+00:00",
+ "price": 47995.0,
+ "oi_usd": 2200234121,
+ "positions": 25398,
+ "long_usd": 1087778437,
+ "short_usd": 1086534202,
+ "coverage_pct": 98.8,
+ "known_wallets": 211774,
+ "trades_last_15m": 5938
+}
